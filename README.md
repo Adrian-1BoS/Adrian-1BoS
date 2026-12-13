@@ -17,7 +17,7 @@ Hoje, uno visão de negócio e tecnologia utilizando **Python, SQL, RPA, Power B
 | **Jovem Aprendiz CIEE** | Amazônia Azul Tecnologias de Defesa S.A. | Gestão de arquivos físicos e digitais da área financeira, controle de comprovações e resolução de pendências documentais. **Destaque:** Estruturei um pipeline de [Extração, Transformação e Carga](https://github.com/Adrian-1BoS/auditoria-sequencial-ordens-bancarias) com *Log Parser 2.2* e Excel para auditar milhares de comprovantes em PDF e detectar quebras de sequência numérica, além de redigir a documentação técnica para a equipe. |
 
 ---
-## Alguns Projetos
+## Projetos em Destaque
 | Projeto | Descrição e Impacto |
 | :--- | :--- |
 | **[Infomed](https://github.com/Adrian-1BoS/Infomed)** | **3º lugar na Expotech (1º semestre).** Sistema de gestão e triagem de medicamentos que cruza princípios ativos para alertar possíveis incompatibilidades medicamentosas entre prescrições. |
