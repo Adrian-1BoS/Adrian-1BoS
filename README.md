@@ -1,4 +1,5 @@
 # Adrian Carlos de Macedo
+[linkedin](www.linkedin.com/in/adrian-carlos-de-macedo-bos)
 
 Sou estudante de **Analise e Desenvolvimento de Sistema** pela UniFECAF, focado em automação de processos, engenharia de dados e desenvolvimento backend.
 
